@@ -1,0 +1,7 @@
+* **Registry** One Computer, many Objects. ObjectId is an Int. Spatially close. Objects (including Avatars) can and will migrate between Registries often.
+
+* **Domain** Many Registries, across a network that shares spatially close entities like Avatars. ObjectId Is is a Registry Guid and an Int. Domains are collections of Registries based on nearest-neighbor heuristics.
+
+* **Federation** Collection of Domains. Implements INetworkKernel.
+
+Going to need a fast (C++/ASM) Voronoi diagram creator that is preferably inaccurate but uses the previous state to make a new state.
