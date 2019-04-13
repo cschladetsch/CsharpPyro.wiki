@@ -1,4 +1,4 @@
-Welcome to the Diver wiki!
+Welcome to the Pyro wiki!
 
 Start with [Overview](diver), then the [TechnicalOverview](tech-overview).
 
