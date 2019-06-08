@@ -1,4 +1,4 @@
-Based on Pi/Rho/Zeta [Proxy](Proxy) and [Agent](Agent) objects.
+Based on Pi/Rho [Proxy](Proxy) and [Agent](Agent) objects.
 
 * **[Registry](Registry)** One Computer, many Objects. [ObjectId](ObjectId) is an Int. Spatially close. Objects (including Avatars) can and will migrate between Registries often.
 
