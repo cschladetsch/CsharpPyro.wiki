@@ -1,2 +1,2 @@
 # Executor
-Processes [Continuations](continuations).
+Processes [Continuations](continuation).
