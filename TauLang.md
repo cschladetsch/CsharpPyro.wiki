@@ -1,6 +1,12 @@
 # Tau
 
-Tau takes a C#-like file and generates two C# files:
+Tau takes a C#-like file with a namespace and a one or more [Tau Interfaces](tauInterfaces) and generates two C# files:
 
-1. Proxy
-2. Agent
+1. [ProxyBase](Proxy).
+2. [AgentBase](Agent).
+
+## Syntax
+
+## Examples
+
+## Tests
