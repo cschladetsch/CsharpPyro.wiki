@@ -29,9 +29,9 @@ In general, every folder has a `ReadMe.md` file that describes the context and u
 
 #### Pi
 
-### Rho
+#### Rho
 
-### Tau
+#### Tau
 
 ### Network
 
