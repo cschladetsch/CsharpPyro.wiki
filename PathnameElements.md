@@ -1,5 +1,7 @@
 # Pathname Elements
 
+See [Pathname](Core/Pathname.cs).
+
 Can be one of the:
 
 * Separator: '/'
