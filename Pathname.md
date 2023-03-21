@@ -1,4 +1,4 @@
 # Pathname
 
-A **Pathname** is a sequence of **Pathname::Elements**[PathnameElements].
+A **Pathname** is a sequence of [Pathname::Elements](PathnameElements).
 
