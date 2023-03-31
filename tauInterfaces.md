@@ -59,3 +59,7 @@ namespace Pyro.Network.MyNamespaceAgent {
 ## Void
 
 Note that void has to be handled specially. It cannot be used directly as a type argument to `IFuture<T>`, so we use `Pyro.BuiltinTypes.Void` for this. This allows the caller to still `await` when a call that returns nothing has been completed.
+
+## Todo
+
+Not place Agents and Proxies in namespace `Pyro.Network` by default.
