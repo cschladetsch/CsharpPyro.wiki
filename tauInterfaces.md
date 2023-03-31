@@ -24,15 +24,19 @@ For example, from the above interface, *TauGenerator* produces the following:
 ### Proxy
 
 ```C#
+using Flow;
+
+using Pyro;
+using Pyro.Network;
 using Void = Pyro.BuiltinTypes.Void;
 
-namespace Pyro.Network.MyNamespaceAgent {
-    public interface IFooAgent : IAgentBase {
-        string Name { get; set; }
-        string Name2 { set;  }
-        string Name3 { get;  }
-        Void Act();
-        string Add(string a, string b);
+namespace Pyro.Network.MyNamespaceProxy {
+    public interface IFooProxy : IProxyBase {
+        IFuture<string> Name { get; set; }
+        IFuture<string> Name2 { set;  }
+        IFuture<string> Name3 { get;  }
+        IFuture<Void> Act();
+        IFuture<string> Add(string a, string b);
     }
 }
 ```
