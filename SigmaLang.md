@@ -8,5 +8,5 @@ Rather it is being created with and for AI integration that can and will change 
 
 ```Sigma
 [...preamble exempted...]
-This code examines a photo and extracts the number of faces and their expressed emotion.
+Examine a photo and extract the number of faces and their expressed emotion. Show the output as a table. Include names from my Facebook or Gmail.
 ```
