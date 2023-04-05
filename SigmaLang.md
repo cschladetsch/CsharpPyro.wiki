@@ -8,7 +8,7 @@ Rather it is being created with and for AI integration that can and will change 
 
 ```Sigma
 [...preamble exempted...]
-Examine a photo and extract the number of faces and their expressed emotion. 
+Examine [this](link) photo and extract the number of faces and their expressed emotion. 
 
 Show the output as a table. 
 
